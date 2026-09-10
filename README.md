@@ -66,7 +66,7 @@ $$Z = [Z_{\mathrm{ego}} \, \vert{}\vert{} \, Z_{\mathrm{lp}} \, \vert{}\vert{} \
 
 A learnable gating network produces three logits for every node. The logits are converted into channel weights using a softmax:
 
-$$\alpha = \operatorname{softmax}(g(Z))$$
+$$\alpha = \mathrm{softmax}(g(Z))$$
 
 The final representation is obtained by a weighted combination:
 
@@ -92,7 +92,7 @@ The auxiliary loss is incorporated into the training objective.
 
 After channel fusion, PRITAM applies batch normalization followed by a residual connection:
 
-$$H' = \operatorname{BN}(Z_{\mathrm{fused}}) + \operatorname{Residual}(X)$$
+$$H' = \mathrm{BN}(Z_{\mathrm{fused}}) + \mathrm{Residual}(X)$$
 
 The residual mapping is an identity when the input and output dimensions match and a linear projection otherwise.
 
@@ -102,7 +102,7 @@ The residual mapping is an identity when the input and output dimensions match a
 
 The PRITAM model begins with an input projection:
 
-$$H_0 = \operatorname{Dropout} \left( \operatorname{ReLU}(XW_{\mathrm{in}}) \right)$$
+$$H_0 = \mathrm{Dropout} \left( \mathrm{ReLU}(XW_{\mathrm{in}}) \right)$$
 
 The representation is then passed through multiple PRITAM layers. By default, the implementation supports multiple layers and uses **Jumping Knowledge (JK) concatenation**:
 
