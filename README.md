@@ -395,95 +395,50 @@ This reduces the computational components of the architecture while retaining th
 PRITAM/
 
 │
-
 ├── README.md
-
 ├── .gitignore
-
 │
-
 ├── Main/
-
 │   ├── pritam.py
-
 │   ├── benchmark.py
-
 │   ├── benchmark\_PRITAM.ipynb
-
 │   │
-
 │   └── results/
-
 │       ├── accuracy.csv
-
 │       ├── macro\_f1.csv
-
 │       ├── overall\_summary.csv
-
 │       ├── primary\_metric.csv
-
 │       ├── runtime\_seconds.csv
-
 │       ├── make\_figures.py
-
 │       │
-
 │       └── figs/
-
 │           ├── pipeline.png
-
 │           ├── fig\_perf\_profile.pdf
-
 │           ├── fig\_regret\_heatmap.pdf
-
 │           ├── fig\_regret\_pareto.pdf
-
 │           └── fig\_runtime.pdf
-
 │
-
 └── ablations/
-
 &#x20;   │
-
 &#x20;   ├── channel\_exclusion/
-
 &#x20;   │   ├── pritamv3\_heterophilic\_ablation.py
-
 &#x20;   │   ├── pritamv3\_heterophilic\_ablation\_kaggle.ipynb
-
 &#x20;   │   └── results\_pritamv3\_heterophilic\_channel\_ablation/
-
 &#x20;   │
-
 &#x20;   ├── deeper\_layers/
-
 &#x20;   │   ├── pritam\_4layer\_ablation.py
-
 &#x20;   │   └── results\_pritam\_4layer/
-
 &#x20;   │
-
 &#x20;   ├── homophilic/
-
 &#x20;   │   ├── pritamv3\_homophilic\_ablation.py
-
 &#x20;   │   └── results\_pritamv3\_homophilic\_channel\_ablation/
-
 &#x20;   │
-
 &#x20;   ├── modularity\_vs\_hp/
-
 &#x20;   │   ├── ablation4\_modularity\_vs\_highpass.py
-
 &#x20;   │   └── results\_abl4\_mod\_vs\_hp/
-
 &#x20;   │
-
 &#x20;   └── single\_channels/
-
 &#x20;       ├── pritamv3\_single\_channel\_heterophilic\_ablation.py
-
 &#x20;       └── results\_pritamv3\_single\_ch/
 
 ```
