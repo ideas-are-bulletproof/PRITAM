@@ -1,0 +1,12 @@
+# ============================================================
+# PRITAM - Files and folders excluded from GitHub
+# ============================================================
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Old / archived experiments
+/old_results/
+
+# Extra experiments not included in the main repository
+/Extra_Ablations/

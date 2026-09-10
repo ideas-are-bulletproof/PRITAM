@@ -1,0 +1,5 @@
+dataset,pritamv3,no_ego,no_lowpass,no_modularity
+cora,70.81,70.72,70.74,71.90
+citeseer,54.86,54.88,55.39,55.64
+pubmed,73.75,68.89,73.66,73.20
+amazon-photo,94.09,92.05,93.93,94.46

@@ -1,0 +1,12 @@
+dataset,pritam,pritam_hp
+texas,79.78±5.75,79.78±6.42
+wisconsin,81.53±4.06,81.61±4.54
+cornell,71.35±6.21,70.22±8.29
+actor,34.88±1.67,32.90±1.01
+chameleon,66.79±2.88,63.78±2.12
+squirrel,50.65±4.08,48.07±2.13
+roman-empire,85.56±0.85,83.57±1.84
+amazon-ratings,51.54±0.77,50.45±0.79
+minesweeper,89.70±1.00,90.42±0.89
+questions,74.37±1.25,73.65±1.68
+AVERAGE,68.61,67.44

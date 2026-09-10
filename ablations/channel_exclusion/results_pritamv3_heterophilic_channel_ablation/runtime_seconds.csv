@@ -1,0 +1,11 @@
+dataset,pritamv3,no_ego,no_lowpass,no_modularity
+texas,179.9,126.6,133.7,141.0
+wisconsin,169.3,113.5,124.4,132.3
+cornell,169.3,123.0,132.0,128.9
+actor,219.4,198.7,161.7,197.5
+chameleon,167.1,210.9,119.1,180.0
+squirrel,740.7,770.8,429.2,470.4
+roman-empire,2491.9,2094.2,1308.4,1666.9
+amazon-ratings,3960.1,3375.2,2358.0,2250.9
+minesweeper,951.1,868.4,723.7,467.6
+questions,2533.7,2377.1,1597.7,1536.7

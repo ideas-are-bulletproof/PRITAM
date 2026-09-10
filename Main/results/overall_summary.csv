@@ -1,0 +1,8 @@
+,avg_primary_%,mean_rank
+acmgcn,68.5,2.8
+pritam,68.89,3.1
+h2gcn,65.8,3.4
+sage,65.99,3.9
+glognn++,55.38,4.56
+linkx,57.7,5.0
+gprgnn,60.72,5.0

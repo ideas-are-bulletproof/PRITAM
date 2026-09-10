@@ -1,0 +1,11 @@
+dataset,only_ego,only_lowpass,only_modularity
+texas,72.7,81.6,66.4
+wisconsin,72.0,76.1,65.1
+cornell,73.9,95.1,78.7
+actor,257.8,278.0,278.5
+chameleon,148.9,344.9,339.1
+squirrel,426.5,1527.9,1717.0
+roman-empire,1077.0,3657.9,4274.2
+amazon-ratings,2140.7,5249.7,5950.7
+minesweeper,336.0,1142.0,1118.5
+questions,1782.9,4281.8,3943.0
