@@ -577,6 +577,6 @@ License information will be added before the public release.
 
 ---
 
-## Contact
+## Contac
 
 For questions, issues, or discussions regarding the implementation, please open an issue in this repository.
